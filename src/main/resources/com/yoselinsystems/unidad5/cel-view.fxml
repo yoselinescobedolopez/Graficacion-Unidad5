@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.Group?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.yoselinsystems.unidad5.controller.CelController">
+    <Group fx:id="rootGroup">
+        <Button fx:id="btnRegresar" text="Regresar" layoutX="10" layoutY="10" onAction="#onRegresar"/>
+    </Group>
+</AnchorPane>

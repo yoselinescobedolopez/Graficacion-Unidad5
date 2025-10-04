@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.yoselinsystems.unidad5.controller.AnimacioncontroladaController"
+            prefWidth="800" prefHeight="600">
+
+    <!-- Contenedor para la escena 3D -->
+    <Pane fx:id="subSceneContainer" prefWidth="800" prefHeight="500" />
+
+    <!-- Botón Regresar -->
+    <Button fx:id="btnRegresar"
+            text="Regresar"
+            layoutX="10" layoutY="10"
+            onAction="#onRegresar" />
+
+    <HBox spacing="10" alignment="CENTER" layoutY="520" layoutX="300">
+        <Button text="Izquierda" onAction="#moverIzquierda"/>
+        <Button text="Derecha" onAction="#moverDerecha"/>
+    </HBox>
+</AnchorPane>

@@ -1,0 +1,11 @@
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Button?>
+<StackPane fx:id="root"
+           fx:controller="com.yoselinsystems.unidad5.controller.MorphingController"
+           xmlns:fx="http://javafx.com/fxml">
+    <VBox spacing="10">
+        <Button text="Start Morphing" onAction="#startMorphing"/>
+        <Button text="Regresar" fx:id="btnRegresar" onAction="#onRegresar"/>
+    </VBox>
+</StackPane>
